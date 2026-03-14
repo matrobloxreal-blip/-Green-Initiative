@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Soubhagya Green Initiative</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:linear-gradient(120deg,#0f5132,#198754,#4caf50);
+min-height:100vh;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+padding:20px 8%;
+position:fixed;
+width:100%;
+top:0;
+backdrop-filter:blur(10px);
+background:rgba(255,255,255,0.05);
+z-index:1000;
+}
+
+nav h2{
+font-weight:600;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+/* Hero */
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:60px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:12px 30px;
+background:rgba(255,255,255,0.2);
+border-radius:30px;
+backdrop-filter:blur(10px);
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+
+.btn:hover{
+background:white;
+color:#198754;
+}
+
+/* Sections */
+
+section{
+padding:100px 10%;
+}
+
+.glass{
+background:rgba(255,255,255,0.1);
+border-radius:20px;
+padding:30px;
+backdrop-filter:blur(12px);
+box-shadow:0 8px 25px rgba(0,0,0,0.2);
+}
+
+/* Activities */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+padding:25px;
+border-radius:15px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+background:rgba(255,255,255,0.2);
+}
+
+/* Form */
+
+form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:none;
+border-radius:10px;
+outline:none;
+}
+
+button{
+padding:12px;
+border:none;
+border-radius:30px;
+background:#d1e7dd;
+color:#0f5132;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+background:white;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:30px;
+margin-top:60px;
+background:rgba(0,0,0,0.2);
+}
+
+/* Thank you page */
+
+#thankyou{
+display:none;
+height:100vh;
+align-items:center;
+justify-content:center;
+flex-direction:column;
+text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<h2>The Soubhagya Green Initiative</h2>
+<div>
+<a href="#about">About</a>
+<a href="#activities">Activities</a>
+<a href="#join">Join</a>
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1 class="title">The Soubhagya Green Initiative</h1>
+
+<p class="subtitle">
+Together we clean streets, protect nature, and build a greener future.
+</p>
+
+<a href="#join" class="btn">Join the Movement</a>
+
+</div>
+
+<div class="nature-overlay"></div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+<div class="glass">
+<h2>About Our Initiative</h2>
+<br>
+<p>
+The Soubhagya Green Initiative is a community-driven movement
+focused on cleaning streets, protecting the environment,
+planting trees, and inspiring people to care for nature.
+Together we can create a cleaner and greener world.
+                 <h3>- A Scheme By Soubhagya</h3>
+</p>
+</div>
+</section>
+
+<!-- ACTIVITIES -->
+
+<section id="activities">
+<h2>Our Activities</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Street Cleaning</h3>
+<p>Volunteers come together to clean streets and public spaces.</p>
+</div>
+
+<div class="card">
+<h3>Tree Planting</h3>
+<p>We plant trees to restore green spaces and improve air quality.</p>
+</div>
+
+<div class="card">
+<h3>Community Awareness</h3>
+<p>We educate communities about protecting the environment.</p>
+</div>
+
+<div class="card">
+<h3>Nature Protection</h3>
+<p>Our mission is to protect natural ecosystems and wildlife.</p>
+</div>
+
+</div>
+</section>
+
+<!-- JOIN FORM -->
+
+<section id="join">
+
+<div class="glass">
+
+<h2>Join The Initiative</h2>
+<br>
+
+<form id="joinForm">
+
+<input type="text" placeholder="Full Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="City">
+
+<textarea placeholder="Why do you want to join?" rows="4"></textarea>
+
+<button type="submit">Join The Soubhagya Green Initiative</button>
+
+</form>
+
+</div>
+
+</section>
+
+<!-- THANK YOU PAGE -->
+
+<section id="thankyou">
+
+<h1>Thank You 🌿</h1>
+
+<p>
+Thank you for joining The Soubhagya Green Initiative.
+
+Together we will protect nature and build a greener future.
+</p>
+
+<h1>We will Contact you Soon.</h1>
+
+<br>
+
+<button onclick="goBack()">Go Back to Website</button>
+
+</section>
+
+<footer>
+<p>© 2026 The Soubhagya Green Initiative</p>
+</footer>
+
+<script>
+
+const form = document.getElementById("joinForm");
+
+form.addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.querySelector("body").scrollTo(0,0);
+
+document.getElementById("thankyou").style.display="flex";
+
+document.querySelectorAll("section").forEach(sec=>{
+if(sec.id !== "thankyou"){
+sec.style.display="none";
+}
+});
+
+});
+
+function goBack(){
+
+location.reload();
+
+}
+
+</script>
+
+<div id="tree-container">
+<div class="tree">
+<div class="trunk"></div>
+<div class="leaves"></div>
+</div>
+</div>
+
+<script src="main.js"></script>
+<script src="animation.js"></script>
+
+</body>
+</html>
